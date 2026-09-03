@@ -36,10 +36,13 @@ I'm a Computer Science student passionate about building real-world applications
 Python, C++, JavaScript  
 
 **Frontend:**  
-HTML, CSS  
+HTML, CSS 
 
 **Backend & Tools:**  
 Flask, MongoDB, Git  
+
+**Frameworks & Tools:**  
+react, vite, figma, git, 
 
 
 ---
